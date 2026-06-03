@@ -1,0 +1,174 @@
+# =====================================
+# 🧠 PYTHON & GENERAL BACKEND FILES
+# =====================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+myenv/
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+test-results/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# =====================================
+# 🧩 PROJECT-SPECIFIC FILES
+# =====================================
+
+outputs/
+uploads/
+
+# Log files
+*.log
+*.out
+*.err
+logs/
+debug.log
+
+# =====================================
+# 💻 IDE & OS FILES
+# =====================================
+
+.vscode/
+.settings/
+.idea/
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temp or backup
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# =====================================
+# 🔐 ENVIRONMENT & CREDENTIALS
+# =====================================
+
+.env
+.env.local
+.env.*.local
+.envrc
+*.key
+*.pem
+secrets.*
+
+# =====================================
+# 📦 BACKEND STRUCTURE
+# =====================================
+
+Backend/**/__pycache__/
+Backend/Aarogyam_Model/__pycache__/
+Backend/Api/__pycache__/
+Backend/Aarogyam_Model/outputs/
+Backend/uploads/
+Backend/outputs/
+
+# =====================================
+# 🌐 FRONTEND (React / Node)
+# =====================================
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Production build output
+dist/
+dist-ssr/
+build/
+
+# ✅ DO NOT IGNORE THESE (needed for reinstalling)
+!package.json
+!package-lock.json
+!yarn.lock
+!pnpm-lock.yaml
+
+# ✅ DO NOT IGNORE SOURCE DIRECTORIES
+!src/
+!public/
+!lib/
+!utils/
+!components/
+!hooks/
+!context/
+!assets/
+!styles/
+!pages/
+
+# Local environment files
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Cache
+.cache/
+.parcel-cache/
+turbo/
+
+# Coverage
+coverage/
+*.lcov
+
+# Misc
+*.tgz
+*.env.backup
+*.env.temp
+firebase-debug.log
